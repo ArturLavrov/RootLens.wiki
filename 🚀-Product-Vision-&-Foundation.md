@@ -259,7 +259,7 @@ Core capabilities:
 
 ---
 
-## 🔍 Intelligent Search
+## 🔍 Basic Search
 
 Core capabilities:
 - Search incidents
