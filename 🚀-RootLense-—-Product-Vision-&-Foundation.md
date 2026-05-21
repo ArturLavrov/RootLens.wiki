@@ -239,10 +239,8 @@ The MVP focuses on creating the foundational operational intelligence platform.
 
 Core capabilities:
 - Create and manage incidents
-- Incident timeline tracking
 - Severity classification
 - Status management
-- Ownership assignment
 
 ---
 
@@ -253,18 +251,6 @@ Core capabilities:
 - Evidence collection
 - Timeline reconstruction
 - Investigation notes
-- Correlation between operational signals
-
----
-
-## 🤖 AI-Assisted RCA
-
-Core capabilities:
-- AI-assisted incident summarization
-- Context-aware investigation assistance
-- Suggested root causes
-- Suggested investigation paths
-- Operational knowledge retrieval via RAG
 
 ---
 
@@ -272,10 +258,6 @@ Core capabilities:
 
 Core capabilities:
 - Structured postmortem creation
-- RCA documentation
-- Action item tracking
-- Incident-to-postmortem linking
-- Searchable historical incidents
 
 ---
 
@@ -285,17 +267,13 @@ Core capabilities:
 - Search incidents
 - Search investigations
 - Search postmortems
-- Semantic search
-- Operational knowledge retrieval
 
 ---
 
 ## ☁️ Cloud-Native SaaS Foundation
 
 Core capabilities:
-- Multi-tenant architecture
 - AWS-native infrastructure
-- Kubernetes deployment
 - Terraform-managed infrastructure
 - Observability-first design
 
@@ -345,7 +323,6 @@ Over time, the platform evolves from:
 → AI-assisted operational reasoning
 → Autonomous operational analysis
 
----
 
 # 🧠 Long-Term Vision Areas
 
@@ -363,7 +340,6 @@ Create a continuously evolving graph connecting:
 - Root causes
 - Operational patterns
 
----
 
 ## 🤖 AI-Native Incident Intelligence
 
@@ -375,7 +351,6 @@ Future AI capabilities:
 - Operational anomaly reasoning
 - AI-generated investigation plans
 
----
 
 ## 📚 Organizational Memory System
 
@@ -384,7 +359,6 @@ RootLense should become:
 - A historical reliability knowledge base
 - A learning platform for engineering organizations
 
----
 
 # 🎯 Strategic Positioning
 
