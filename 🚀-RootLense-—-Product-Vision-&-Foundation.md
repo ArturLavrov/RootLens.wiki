@@ -1,5 +1,3 @@
-# 🚀 RootLense — Product Vision & Foundation
-
 # 🌍 Product Mission Statement
 
 RootLense exists to help engineering organizations investigate, understand, and learn from production incidents faster and more effectively.
